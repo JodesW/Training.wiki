@@ -1,6 +1,9 @@
 # Heading 1
 
 This is my first github test.
+| col1 | col2 |
+--- | ---
+| row2 | col2 |
 
 ## Heading 2
 
